@@ -7,6 +7,7 @@ Feel free to contribute and submit a PR!
 ## 🚀 Connect with RocketGod
 
 - 🎥 [RocketGod's YouTube Channel](https://youtube.com/@lordRocketGod)
+- ⛰️ [RocketGod's Secret Lair](https://rocketgod.dev)
 - 🛒 [Lab401 - Use code ROCKETGOD for a 5% discount!](https://lab401.com/r?id=iop7bf)
 - 🏴‍☠️ [The Pirates' Plunder (Discord)](https://discord.gg/thepirates)
 
