@@ -13,6 +13,9 @@ Feel free to contribute and submit a PR!
 
 ## 📡 Excellent SDR Software
 
+### [Mayhem Mobile](https://github.com/RocketGod-git/mayhem-mobile)
+- A software defined radio that runs on the device in your hand. Mayhem Mobile drives a HackRF or an RTL-SDR straight over USB, does all of the signal work locally, and turns the raw radio into more than thirty apps: live aircraft, trunked dispatch, pagers, utility meters, weather balloons, satellites, mesh networks, and much more. One shared codebase ships three ways: a web app (WebUSB), an Android app (Kotlin + Jetpack Compose), and an Apple app for iPhone, iPad and Mac.
+
 ### [SDR++](https://github.com/AlexandreRouma/SDRPlusPlus)
 - A modern SDR application with multiple functionalities.
 
